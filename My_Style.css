@@ -72,6 +72,98 @@ div.article {
   height: auto;
   display: flow-root;   /* was: display: block; - makes the box grow to contain the floated logo */
 }
+
+/* COLLECTION STATISTICS */
+
+.garage-stats {
+    margin-top: 65px;
+    margin-bottom: 65px;
+    padding: 35px 25px;
+    background: #151719;
+    border-top: 2px solid #8F1117;
+    border-bottom: 2px solid #8F1117;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.stats-heading span {
+    color: #8F1117;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.stats-heading h2 {
+    color: #F2EEE6;
+    font-family: 'Oswald', sans-serif;
+    font-size: 30px;
+    letter-spacing: 3px;
+    margin-top: 8px;
+}
+
+.stats-line {
+    width: 65px;
+    height: 3px;
+    background: #8F1117;
+    margin: 15px auto 35px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.stat-card {
+    padding: 15px 5px;
+    border-right: 1px solid #393939;
+}
+
+.stat-card:last-child {
+    border-right: none;
+}
+
+.stat-number {
+    color: #F2EEE6;
+    font-size: clamp(35px, 5vw, 55px);
+    font-weight: 700;
+    font-family: 'Oswald', sans-serif;
+    margin: 0;
+}
+
+.stat-card p {
+    color: #999999;
+    font-size: 13px;
+    letter-spacing: 3px;
+    margin-top: 8px;
+    font-weight: 600;
+}
+
+@media (max-width: 576px) {
+    .garage-stats {
+        padding: 25px 10px;
+    }
+
+    .stats-grid {
+        gap: 5px;
+    }
+
+    .stat-card {
+        padding: 10px 2px;
+    }
+
+    .stat-card p {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .stat-number {
+        scroll-behavior: auto;
+    }
+}
+
 div.para {
   float:center;
   width: 100%;
